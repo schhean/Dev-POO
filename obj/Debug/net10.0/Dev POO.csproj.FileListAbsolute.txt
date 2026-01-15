@@ -1,0 +1,14 @@
+C:\Users\sokch\Desktop\Dev POO\bin\Debug\net10.0\Dev POO.exe
+C:\Users\sokch\Desktop\Dev POO\bin\Debug\net10.0\Dev POO.deps.json
+C:\Users\sokch\Desktop\Dev POO\bin\Debug\net10.0\Dev POO.runtimeconfig.json
+C:\Users\sokch\Desktop\Dev POO\bin\Debug\net10.0\Dev POO.dll
+C:\Users\sokch\Desktop\Dev POO\bin\Debug\net10.0\Dev POO.pdb
+C:\Users\sokch\Desktop\Dev POO\obj\Debug\net10.0\Dev POO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sokch\Desktop\Dev POO\obj\Debug\net10.0\Dev POO.AssemblyInfoInputs.cache
+C:\Users\sokch\Desktop\Dev POO\obj\Debug\net10.0\Dev POO.AssemblyInfo.cs
+C:\Users\sokch\Desktop\Dev POO\obj\Debug\net10.0\Dev POO.csproj.CoreCompileInputs.cache
+C:\Users\sokch\Desktop\Dev POO\obj\Debug\net10.0\Dev POO.dll
+C:\Users\sokch\Desktop\Dev POO\obj\Debug\net10.0\refint\Dev POO.dll
+C:\Users\sokch\Desktop\Dev POO\obj\Debug\net10.0\Dev POO.pdb
+C:\Users\sokch\Desktop\Dev POO\obj\Debug\net10.0\Dev POO.genruntimeconfig.cache
+C:\Users\sokch\Desktop\Dev POO\obj\Debug\net10.0\ref\Dev POO.dll
